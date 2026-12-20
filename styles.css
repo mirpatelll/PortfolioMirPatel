@@ -154,7 +154,8 @@ strong { font-weight: 600; }
 .nav { display: flex; align-items: center; justify-content: space-between; min-height: var(--nav-h); position: relative; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-heading); font-weight: 600; font-size: 1.2rem; color: #FFFFFF; }
 .brand:hover { color: #FFFFFF; }
-.brand-mark { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: #1D4ED8; color: #FFFFFF; font-family: var(--font-heading); font-size: 0.9rem; letter-spacing: -0.02em; }
+.brand-svg { width: 38px; height: 38px; flex: none; border-radius: 11px; box-shadow: 0 4px 14px rgba(29, 78, 216, 0.35); transition: transform .2s ease; }
+.brand:hover .brand-svg { transform: rotate(-4deg) scale(1.04); }
 .is-scrolled .brand, .is-scrolled .brand:hover { color: var(--text); }
 
 .nav-toggle { display: inline-flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; width: 44px; height: 44px; background: transparent; border: 0; border-radius: 10px; cursor: pointer; }
