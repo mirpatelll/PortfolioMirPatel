@@ -6,36 +6,34 @@
   <title>Mir Patel | Software, Data, and IT</title>
   <meta name="description" content="Mir Patel builds web apps, works with data, and keeps business tech running. Clemson Computer Information Systems, class of December 2026, open to full time roles.">
   <meta name="author" content="Mir Patel">
-  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0F172A" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0F172A">
   <link rel="canonical" href="https://mirpatel.one/">
 
-  <!-- Open Graph / LinkedIn -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mirpatel.one/">
   <meta property="og:site_name" content="Mir Patel">
   <meta property="og:title" content="Mir Patel | Software, Data, and IT">
   <meta property="og:description" content="I build web apps, work with data, and keep business tech running. Clemson CIS, class of December 2026.">
-  <meta property="og:image" content="https://mirpatel.one/assets/images/og-image.png">
+  <meta property="og:image" content="https://mirpatel.one/assets/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Mir Patel. I build web apps, work with data, and keep business tech running.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Mir Patel | Software, Data, and IT">
   <meta name="twitter:description" content="I build web apps, work with data, and keep business tech running. Clemson CIS, class of December 2026.">
-  <meta name="twitter:image" content="https://mirpatel.one/assets/images/og-image.png">
+  <meta name="twitter:image" content="https://mirpatel.one/assets/images/og-image.jpg">
 
-  <!-- Icons -->
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/images/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
 
-  <!-- Preloads (fonts are self hosted) -->
   <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/images/headshot.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" as="image" type="image/webp" href="assets/images/headshot.webp" imagesrcset="assets/images/headshot-480.webp 480w, assets/images/headshot.webp 800w" imagesizes="(min-width: 900px) 340px, 200px" fetchpriority="high">
+  <link rel="preload" as="image" type="image/webp" href="assets/images/banner.webp">
+  <link rel="preconnect" href="https://api.github.com" crossorigin>
 
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=3">
 
   <script type="application/ld+json">
   {
@@ -44,7 +42,7 @@
     "name": "Mir Patel",
     "url": "https://mirpatel.one/",
     "image": "https://mirpatel.one/assets/images/headshot.jpg",
-    "jobTitle": "Associate, Technology and Investments",
+    "jobTitle": "Technology Associate",
     "worksFor": { "@type": "Organization", "name": "Alesian", "url": "https://www.alesian.com" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Clemson University" },
     "sameAs": [
@@ -57,17 +55,12 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ============ NAV ============ -->
   <header class="site-header">
     <nav class="nav container" aria-label="Primary">
-      <a class="brand" href="#top">Mir Patel</a>
-
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">MP</span>Mir Patel</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span><span class="nav-toggle-bar"></span>
       </button>
-
       <div class="nav-menu" id="nav-menu">
         <ul class="nav-links">
           <li><a href="#projects">Projects</a></li>
@@ -75,7 +68,7 @@
           <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-        <a class="btn btn-primary btn-sm" href="assets/Mir_Patel_Resume.pdf?v=2" target="_blank" rel="noopener">Resume</a>
+        <a class="btn btn-primary btn-sm" href="assets/Mir_Patel_Resume.pdf?v=3" target="_blank" rel="noopener">Resume</a>
       </div>
     </nav>
   </header>
@@ -83,34 +76,46 @@
   <main id="main">
     <!-- ============ HERO ============ -->
     <section class="hero" id="top">
+      <picture class="hero-banner" aria-hidden="true">
+        <source srcset="assets/images/banner.webp" type="image/webp">
+        <img src="assets/images/banner.jpg" alt="" width="800" height="200" fetchpriority="high">
+      </picture>
+      <div class="hero-shade" aria-hidden="true"></div>
+
       <div class="container hero-inner">
         <div class="hero-text">
-          <p class="eyebrow">Clemson CIS · Class of Dec 2026 · Open to full time roles</p>
+          <p class="hero-tag">Clemson CIS · Class of Dec 2026 · Open to full time roles</p>
           <h1 class="hero-title">Hi, I'm Mir.</h1>
           <p class="hero-sub">I build web apps, work with data, and keep business tech running.</p>
           <p class="hero-line">CIS student who handles tech at a global advisory firm, has shipped full stack apps, and ran IT at two retail companies.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">See my projects</a>
-            <a class="btn btn-secondary" href="assets/Mir_Patel_Resume.pdf?v=2" target="_blank" rel="noopener">Resume</a>
+            <a class="btn btn-light" href="#projects">See my projects</a>
+            <a class="btn btn-ghost" href="assets/Mir_Patel_Resume.pdf?v=3" target="_blank" rel="noopener">Resume</a>
             <div class="social-links">
               <a class="icon-link" href="https://github.com/mirpatelll" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
               <a class="icon-link" href="https://www.linkedin.com/in/mir-patel-273364245/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
             </div>
           </div>
+          <p class="live-line" data-live-summary hidden aria-live="polite"><span class="pulse" aria-hidden="true"></span><span data-live-text></span></p>
         </div>
+
         <div class="hero-photo">
           <picture>
-            <source srcset="assets/images/headshot.webp" type="image/webp">
-            <img src="assets/images/headshot.jpg" alt="Mir Patel" width="367" height="532" fetchpriority="high" decoding="async">
+            <source type="image/webp" srcset="assets/images/headshot-480.webp 480w, assets/images/headshot.webp 800w" sizes="(min-width: 900px) 340px, 200px">
+            <img src="assets/images/headshot.jpg" srcset="assets/images/headshot-480.jpg 480w, assets/images/headshot.jpg 800w" sizes="(min-width: 900px) 340px, 200px" alt="Mir Patel in a navy suit, smiling" width="800" height="1000" fetchpriority="high" decoding="async">
           </picture>
         </div>
       </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats-wrap" aria-label="Highlights">
       <div class="container">
-        <ul class="stats" aria-label="Highlights">
+        <ul class="stats">
           <li><strong>700+</strong><span>automated tests</span></li>
           <li><strong>8</strong><span>Scrum sprints shipped</span></li>
           <li><strong>98 site</strong><span>resort website</span></li>
-          <li><strong>6</strong><span>projects live</span></li>
+          <li><strong>4</strong><span>live web apps</span></li>
         </ul>
       </div>
     </section>
@@ -162,183 +167,201 @@
       </div>
     </section>
 
+
     <!-- ============ PROJECTS ============ -->
     <section class="section" id="projects">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Projects</p>
-          <h2>Things I've built.</h2>
+          <h2>Things I've built and shipped.</h2>
+          <p class="section-lede">Live apps you can open right now. Status dots are checked from your browser when the page loads.</p>
         </div>
 
-        <div class="featured-grid">
-          <article class="card card-featured reveal">
-            <img class="card-shot" src="assets/images/shot-laystat.webp" alt="LayStat sign in screen" width="1200" height="750" loading="lazy" decoding="async">
-            <div class="card-band band-1">
-              <span class="band-icon" aria-hidden="true"><svg class="bandi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M4 12h16"/></svg></span>
-              <h3 class="card-title">LayStat</h3>
-              <code class="band-code">laystat.netlify.app</code>
-            </div>
-            <div class="card-body">
-              <p class="card-desc">AI app that reads bet slip screenshots and breaks them down in seconds.</p>
-              <ul class="card-bullets">
-                <li>Built solo, end to end.</li>
-                <li>Claude API reads uploaded screenshots.</li>
-                <li>Bankroll tracking and live odds comparison.</li>
+        <div class="featured">
+          <!-- LayStat (spotlight) -->
+          <article class="project project-spotlight reveal">
+            <a class="shot" href="https://laystat.netlify.app" target="_blank" rel="noopener" aria-label="Open LayStat">
+              <span class="shot-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="shot-url">laystat.netlify.app</span><span class="status" data-status-url="https://laystat.netlify.app" hidden>Online</span></span>
+              <img src="assets/images/shot-laystat.webp" alt="LayStat sign in screen" width="1200" height="750" loading="lazy" decoding="async">
+            </a>
+            <div class="project-body">
+              <p class="project-kicker"><svg class="kicker-i" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M4 12h16"/></svg> AI app · Solo build</p>
+              <h3 class="project-title">LayStat</h3>
+              <p class="project-desc">AI app that reads bet slip screenshots and breaks them down in seconds.</p>
+              <ul class="bullets">
+                <li>Built solo, end to end, from requirements to launch.</li>
+                <li>Claude API reads uploaded screenshots. Gemini and The Odds API power the analysis.</li>
+                <li>Bankroll tracking, bet grading, and live odds comparison.</li>
               </ul>
-              <ul class="tags" aria-label="Tech stack"><li>React</li><li>Supabase</li><li>PostgreSQL</li><li>Claude API</li><li>Netlify</li></ul>
-              <div class="card-actions">
-                <a class="btn btn-live btn-sm" href="https://laystat.netlify.app" target="_blank" rel="noopener">Live</a>
-                <a class="btn btn-secondary btn-sm" href="https://github.com/mirpatelll/LayStat" target="_blank" rel="noopener"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> Code</a>
+              <ul class="tags" aria-label="Tech stack"><li>React</li><li>Supabase</li><li>PostgreSQL</li><li>Claude API</li><li>Gemini API</li><li>Netlify</li></ul>
+              <div class="project-actions">
+                <a class="btn btn-primary btn-sm" href="https://laystat.netlify.app" target="_blank" rel="noopener">Open live app</a>
               </div>
             </div>
           </article>
 
-          <article class="card card-featured reveal">
-            <div class="card-band band-2">
-              <span class="band-icon" aria-hidden="true"><svg class="bandi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span>
-              <h3 class="card-title">Good Driver Rewards Platform</h3>
-              <code class="band-code">8 Scrum sprints · 4 person team</code>
+          <!-- Good Driver -->
+          <article class="project reveal">
+            <div class="shot shot-art" aria-hidden="true">
+              <div class="art art-blue">
+                <span class="art-icon"><svg class="bandi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span>
+                <span class="art-chips"><span>8 sprints</span><span>4 person team</span><span>AWS</span></span>
+              </div>
             </div>
-            <div class="card-body">
-              <p class="card-desc">Team web app where trucking companies reward safe drivers with points for a product catalog.</p>
-              <ul class="card-bullets">
+            <div class="project-body">
+              <p class="project-kicker">Team web platform</p>
+              <h3 class="project-title">Good Driver Rewards Platform</h3>
+              <p class="project-desc">Web app where trucking companies reward safe drivers with points for a product catalog.</p>
+              <ul class="bullets">
                 <li>Built the reporting system: sales, points, fees, invoices, charts, CSV export.</li>
+                <li>Built admin tools, the driver role, and the points purchasing system.</li>
                 <li>Set up auto test and deploy to AWS with GitHub Actions.</li>
-                <li>Built admin tools and led the app redesign.</li>
               </ul>
               <ul class="tags" aria-label="Tech stack"><li>Node.js</li><li>Express</li><li>MySQL</li><li>AWS</li><li>GitHub Actions</li></ul>
-              <div class="card-actions">
+              <div class="project-actions">
                 <a class="btn btn-secondary btn-sm" href="https://github.com/nando727/TeamTeam-4910-Project" target="_blank" rel="noopener"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> Code</a>
+                <span class="updated" data-repo="nando727/TeamTeam-4910-Project" hidden></span>
               </div>
             </div>
           </article>
 
-          <article class="card card-featured reveal">
-            <img class="card-shot" src="assets/images/shot-colorcanyon.webp" alt="Color Canyon RV Resort homepage" width="1200" height="750" loading="lazy" decoding="async">
-            <div class="card-band band-3">
-              <span class="band-icon" aria-hidden="true"><svg class="bandi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20L12 4l9 16H3zM12 20v-6l-3.5 6M12 14l3.5 6"/></svg></span>
-              <h3 class="card-title">Color Canyon RV Resort</h3>
-              <code class="band-code">colorcanyonrv.com</code>
-            </div>
-            <div class="card-body">
-            <p class="card-desc">Website for a 98 site RV resort my family runs.</p>
-            <ul class="card-bullets">
-              <li>Seven page responsive site with booking links.</li>
-              <li>Python script keeps content in sync across pages.</li>
-            </ul>
-            <ul class="tags" aria-label="Tech stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li></ul>
-            <div class="card-actions">
-              <a class="btn btn-live btn-sm" href="https://www.colorcanyonrv.com" target="_blank" rel="noopener">Live</a>
-              <a class="btn btn-secondary btn-sm" href="https://github.com/mirpatelll/ColorCanyonUtah" target="_blank" rel="noopener"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> Code</a>
-            </div>
+          <!-- Color Canyon -->
+          <article class="project reveal">
+            <a class="shot" href="https://www.colorcanyonrv.com" target="_blank" rel="noopener" aria-label="Open the Color Canyon RV Resort website">
+              <span class="shot-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="shot-url">colorcanyonrv.com</span><span class="status" data-status-url="https://www.colorcanyonrv.com" hidden>Online</span></span>
+              <img src="assets/images/shot-colorcanyon.webp" alt="Color Canyon RV Resort homepage" width="1200" height="750" loading="lazy" decoding="async">
+            </a>
+            <div class="project-body">
+              <p class="project-kicker">Real business website</p>
+              <h3 class="project-title">Color Canyon RV Resort</h3>
+              <p class="project-desc">Website for a 98 site RV resort my family runs.</p>
+              <ul class="bullets">
+                <li>Seven page responsive site with booking links.</li>
+                <li>Python build script keeps content in sync across pages.</li>
+              </ul>
+              <ul class="tags" aria-label="Tech stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li></ul>
+              <div class="project-actions">
+                <a class="btn btn-primary btn-sm" href="https://www.colorcanyonrv.com" target="_blank" rel="noopener">Visit site</a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/mirpatelll/ColorCanyonUtah" target="_blank" rel="noopener"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> Code</a>
+                <span class="updated" data-repo="mirpatelll/ColorCanyonUtah" hidden></span>
+              </div>
             </div>
           </article>
         </div>
 
-        <div class="small-grid">
-          <article class="card card-small reveal">
-            <img class="card-shot" src="assets/images/shot-battleship.webp" alt="Battleship lobby screen" width="1200" height="750" loading="lazy" decoding="async">
-            <div class="card-small-head">
-              <span class="small-icon" aria-hidden="true"><svg class="bandi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span>
-              <h3 class="card-title">Multiplayer Battleship</h3>
-            </div>
-            <p class="card-desc">Real time multiplayer web game.</p>
-            <ul class="card-bullets">
-              <li>Built the backend REST API, game logic, and database.</li>
-              <li>Passed a full automated test suite.</li>
-              <li>Deployed on Render.</li>
-            </ul>
-            <ul class="tags" aria-label="Tech stack"><li>Python</li><li>Flask</li><li>PostgreSQL</li><li>REST API</li></ul>
-            <div class="card-actions">
-              <a class="btn btn-live btn-sm" href="https://battlefieldgame.netlify.app" target="_blank" rel="noopener">Live</a>
-              <a class="btn btn-secondary btn-sm" href="https://github.com/mirpatelll/FinalProject_Battleship" target="_blank" rel="noopener"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> Code</a>
+        <div class="more">
+          <!-- Battleship -->
+          <article class="project project-sm reveal">
+            <a class="shot" href="https://battlefieldgame.netlify.app" target="_blank" rel="noopener" aria-label="Open Multiplayer Battleship">
+              <span class="shot-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="shot-url">battlefieldgame.netlify.app</span><span class="status" data-status-url="https://battlefieldgame.netlify.app" hidden>Online</span></span>
+              <img src="assets/images/shot-battleship.webp" alt="Battleship lobby screen" width="1200" height="750" loading="lazy" decoding="async">
+            </a>
+            <div class="project-body">
+              <h3 class="project-title">Multiplayer Battleship</h3>
+              <p class="project-desc">Real time multiplayer web game. I built the REST API, game logic, and database, which passed a full automated test suite.</p>
+              <ul class="tags" aria-label="Tech stack"><li>Python</li><li>Flask</li><li>PostgreSQL</li><li>Render</li></ul>
+              <div class="project-actions">
+                <a class="btn btn-primary btn-sm" href="https://battlefieldgame.netlify.app" target="_blank" rel="noopener">Play</a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/mirpatelll/FinalProject_Battleship" target="_blank" rel="noopener"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> Code</a>
+              </div>
             </div>
           </article>
 
-          <article class="card card-small reveal">
-            <div class="card-small-head">
-              <span class="small-icon" aria-hidden="true"><svg class="bandi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="5" rx="1"/><rect x="14" y="16" width="7" height="5" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><path d="M10 5.5h4M6.5 8v6.5a2 2 0 0 0 2 2H14"/></svg></span>
-              <h3 class="card-title">Patient Registration Process Redesign</h3>
+          <!-- Patient Registration -->
+          <article class="project project-sm reveal">
+            <div class="shot shot-art" aria-hidden="true">
+              <div class="art art-slate">
+                <span class="art-icon"><svg class="bandi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="5" rx="1"/><rect x="14" y="16" width="7" height="5" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><path d="M10 5.5h4M6.5 8v6.5a2 2 0 0 0 2 2H14"/></svg></span>
+                <span class="art-flow"><span>Written process</span><b></b><span>Real process</span><b></b><span>Future state</span></span>
+              </div>
             </div>
-            <p class="card-desc">Business analysis case study for a 13 location health system.</p>
-            <ul class="card-bullets">
-              <li>Mapped how registration really works vs the written process.</li>
-              <li>Built a future state process diagram in Visio.</li>
-              <li>Recommended fixing the process before buying new software.</li>
-            </ul>
-            <ul class="tags" aria-label="Skills"><li>Business Analysis</li><li>Process Mapping</li><li>Visio</li></ul>
+            <div class="project-body">
+              <h3 class="project-title">Patient Registration Process Redesign</h3>
+              <p class="project-desc">Business analysis case study for a 13 location health system. Mapped how registration really works, built a future state diagram in Visio, and recommended fixing the process before buying new software.</p>
+              <ul class="tags" aria-label="Skills"><li>Requirements</li><li>Process Mapping</li><li>Visio</li></ul>
+            </div>
           </article>
 
-          <article class="card card-small reveal">
-            <img class="card-shot" src="assets/images/shot-cfb.webp" alt="College Football Tracker games list" width="1200" height="750" loading="lazy" decoding="async">
-            <div class="card-small-head">
-              <span class="small-icon" aria-hidden="true"><svg class="bandi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C3 17 3.5 10 8.5 6.5S17 3 19 5s1.5 9-3.5 12.5S7 21 5 19z"/><path d="M5 19L19 5M9.5 11.5l3 3M12 9l3 3"/></svg></span>
-              <h3 class="card-title">College Football Tracker</h3>
-            </div>
-            <p class="card-desc">Full CRUD app for tracking games.</p>
-            <ul class="tags" aria-label="Tech stack"><li>PostgreSQL</li><li>JavaScript</li></ul>
-            <div class="card-actions">
-              <a class="btn btn-live btn-sm" href="https://collegefootballtracker.online" target="_blank" rel="noopener">Live</a>
+          <!-- CFB -->
+          <article class="project project-sm reveal">
+            <a class="shot" href="https://collegefootballtracker.online" target="_blank" rel="noopener" aria-label="Open College Football Tracker">
+              <span class="shot-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="shot-url">collegefootballtracker.online</span><span class="status" data-status-url="https://collegefootballtracker.online" hidden>Online</span></span>
+              <img src="assets/images/shot-cfb.webp" alt="College Football Tracker games list" width="1200" height="750" loading="lazy" decoding="async">
+            </a>
+            <div class="project-body">
+              <h3 class="project-title">College Football Tracker</h3>
+              <p class="project-desc">Full CRUD app for tracking games, backed by PostgreSQL on its own custom domain.</p>
+              <ul class="tags" aria-label="Tech stack"><li>JavaScript</li><li>PostgreSQL</li></ul>
+              <div class="project-actions">
+                <a class="btn btn-primary btn-sm" href="https://collegefootballtracker.online" target="_blank" rel="noopener">Open app</a>
+              </div>
             </div>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- ============ GITHUB (live, hidden unless data loads) ============ -->
+    <section class="section section-alt" id="github" data-github hidden aria-labelledby="gh-title">
+      <div class="container">
+        <div class="gh">
+          <div class="gh-intro reveal">
+            <p class="eyebrow"><span class="pulse pulse-sm" aria-hidden="true"></span> Live from GitHub</p>
+            <h2 id="gh-title">What I've been pushing.</h2>
+            <p class="section-lede">Pulled straight from the GitHub API when you load this page.</p>
+            <dl class="gh-stats">
+              <div><dt>Public repos</dt><dd data-gh="repos"></dd></div>
+              <div><dt>Last push</dt><dd data-gh="last"></dd></div>
+            </dl>
+            <a class="btn btn-secondary btn-sm" href="https://github.com/mirpatelll" target="_blank" rel="noopener"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> github.com/mirpatelll</a>
+          </div>
+          <ol class="gh-list reveal" data-gh="list"></ol>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ EXPERIENCE ============ -->
-    <section class="section section-alt" id="experience">
+    <section class="section" id="experience">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Experience</p>
           <h2>Where I've worked.</h2>
         </div>
-
         <ol class="timeline">
           <li class="tl-item reveal">
-            <div class="tl-meta">
-              <span class="tl-date">Sep 2023 to Present</span>
-              <span class="tl-place">New York, NY</span>
-            </div>
+            <div class="tl-meta"><span class="tl-date">Sep 2023 to Present</span><span class="tl-place">New York, NY · Remote</span></div>
             <div class="tl-card">
-              <h3>Associate, Technology and Investments <span class="tl-org"><a href="https://www.alesian.com" target="_blank" rel="noopener">Alesian</a></span></h3>
+              <h3>Technology Associate <span class="tl-org"><a href="https://www.alesian.com" target="_blank" rel="noopener">Alesian</a></span></h3>
+              <p class="tl-note">Luxury asset advisory firm.</p>
               <ul>
-                <li>Go to tech person for the firm, handling the company's systems, software, and day to day tech needs.</li>
-                <li>Built financial models and investment theses for partnerships and acquisitions, and presented opportunities in meetings with board members.</li>
-                <li>Researched investment strategies for high value real estate and art, working with partners like auction houses and private dealers.</li>
+                <li>In house tech lead: the website, business software, and user accounts for the whole team.</li>
+                <li>Built financial models and investment theses for art and estate partnerships and acquisitions.</li>
+                <li>Presented investment opportunities to board members in strategy meetings.</li>
               </ul>
             </div>
           </li>
           <li class="tl-item reveal">
-            <div class="tl-meta">
-              <span class="tl-date">Summer 2025</span>
-              <span class="tl-place">Greer, SC</span>
-            </div>
+            <div class="tl-meta"><span class="tl-date">Jun to Aug 2025</span><span class="tl-place">Greer, SC</span></div>
             <div class="tl-card">
               <h3>IT Intern <span class="tl-org">Poinsett Groceries</span></h3>
               <ul>
-                <li>Ran all store tech: POS, registers, cameras, payment systems.</li>
-                <li>Set up and rolled out new registers with no downtime.</li>
+                <li>Managed all on site store tech: registers, cameras, inventory software, and payment systems.</li>
+                <li>Deployed 2 new registers from setup to launch with minimal downtime.</li>
               </ul>
             </div>
           </li>
           <li class="tl-item reveal">
-            <div class="tl-meta">
-              <span class="tl-date">Summer 2024</span>
-              <span class="tl-place">Spartanburg, SC</span>
-            </div>
+            <div class="tl-meta"><span class="tl-date">Jun to Aug 2024</span><span class="tl-place">Spartanburg, SC</span></div>
             <div class="tl-card">
               <h3>IT Intern <span class="tl-org">7-Eleven</span></h3>
               <ul>
-                <li>Handled daily support for POS, registers, and payment equipment.</li>
-                <li>Installed and tested new register hardware during rollout.</li>
+                <li>Main tech contact for store staff across registers, inventory, and payment systems.</li>
+                <li>Cut outside vendor calls by fixing register, camera, and network issues in store.</li>
               </ul>
             </div>
           </li>
           <li class="tl-item reveal">
-            <div class="tl-meta">
-              <span class="tl-date">Ongoing</span>
-              <span class="tl-place">Hurricane, UT</span>
-            </div>
+            <div class="tl-meta"><span class="tl-date">Ongoing</span><span class="tl-place">Hurricane, UT</span></div>
             <div class="tl-card">
               <h3>Co Manager <span class="tl-org">Color Canyon RV Resort</span></h3>
               <ul>
@@ -350,32 +373,37 @@
       </div>
     </section>
 
-    <!-- ============ ABOUT ============ -->
-    <section class="section" id="about">
+    <!-- ============ ABOUT + EDUCATION ============ -->
+    <section class="section section-alt" id="about">
       <div class="container about">
-        <div class="section-head reveal">
+        <div class="about-body reveal">
           <p class="eyebrow">About</p>
           <h2>A bit about me.</h2>
-        </div>
-        <div class="about-body reveal">
           <p>I'm a CIS student at Clemson who likes building things that actually get used. I grew up around business: I help run my family's gas station and an RV resort in Utah, so I think about what tech does for the people using it. Outside of tech I'm in the gym, watching college football, or traveling.</p>
-          <p class="about-meta">President's List · Dean's List · Clemson Fin-Tech Club · English and Gujarati</p>
+          <p class="about-meta">Clemson FinTech Club · BAPS mentor since 2019 · English and Gujarati</p>
         </div>
+        <aside class="edu reveal" aria-label="Education">
+          <p class="edu-label">Education</p>
+          <h3>Clemson University</h3>
+          <p class="edu-degree">B.S. Computer Information Systems · December 2026</p>
+          <ul class="edu-honors"><li>President's List</li><li>Dean's List</li><li>LIFE Scholarship</li></ul>
+          <p class="edu-course"><strong>Coursework:</strong> Software Engineering, Business Analysis, Database Management Systems, Data Visualization</p>
+        </aside>
       </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
-    <section class="section section-alt contact" id="contact">
+    <section class="contact" id="contact">
       <div class="container contact-inner reveal">
-        <p class="eyebrow">Contact</p>
+        <p class="hero-tag">Contact</p>
         <h2 class="contact-title">Let's connect.</h2>
         <p class="contact-sub">Open to full time roles starting 2027. Email's the best way to reach me.</p>
         <div class="contact-actions">
-          <a class="btn btn-primary" href="mailto:mirpatel18@gmail.com"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm0 1 8 7 8-7"/></svg> mirpatel18@gmail.com</a>
-          <button class="btn btn-secondary copy-btn" type="button" data-copy="mirpatel18@gmail.com" aria-live="polite">Copy email</button>
-          <a class="btn btn-secondary" href="https://www.linkedin.com/in/mir-patel-273364245/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn btn-secondary" href="https://github.com/mirpatelll" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn btn-secondary" href="assets/Mir_Patel_Resume.pdf?v=2" target="_blank" rel="noopener">Resume</a>
+          <a class="btn btn-light" href="mailto:mirpatel18@gmail.com"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm0 1 8 7 8-7"/></svg> mirpatel18@gmail.com</a>
+          <button class="btn btn-ghost copy-btn" type="button" data-copy="mirpatel18@gmail.com" aria-live="polite">Copy email</button>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/mir-patel-273364245/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/mirpatelll" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="assets/Mir_Patel_Resume.pdf?v=3" target="_blank" rel="noopener">Resume</a>
         </div>
       </div>
     </section>
@@ -384,10 +412,10 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>© 2026 Mir Patel</p>
-      <a class="text-link" href="#top">Back to top</a>
+      <a class="footer-link" href="#top">Back to top</a>
     </div>
   </footer>
 
-  <script src="script.js" defer></script>
+  <script src="script.js?v=3" defer></script>
 </body>
 </html>
